@@ -2,11 +2,36 @@
 
 所有对 MobBottle 模组的重要更改都记录在这个文件里。
 
+## [26.4-1] - 2026-12-13
+
+### 移植
+
+- 从 26.3 移植至 Minecraft 26.4 + Fabric API 0.169.3
+
+- `fabric.mod.json` 的 minecraft 依赖更新为 `~26.4`
+
+### 调整
+
+- 方块实体渲染器改用 26.4 新的客户端注册表接口（`BlockEntityRenderers.register` 现需传入 `BuiltInClientRegistries.BLOCK_ENTITY_RENDERER`）
+
+- 特殊模型渲染器改为注册进 `BuiltInClientRegistries.SPECIAL_MODEL_RENDERER_TYPE`（`SpecialModelRenderers.ID_MAPPER` 已移除）
+
+- 方块音效由已移除的 `SoundType` 改为 `BlockSoundSets.GLASS`
+
+- 方块实体 `getUpdateTag` 参数适配为 `HolderGetter.Provider`
+
 ## [26.3-1] - 2026-09-17
 ### 移植
 
 - 从 26.2 移植至 Minecraft 26.3 + Fabric API 0.160.6
-没有其他的了
+
+### 调整
+
+- 移除方块 `codec()` / `simpleCodec()` 覆写（26.3 已删除该 API）
+
+- `PushReaction.BLOCK` 改为 `PushReaction.IMMOVEABLE`
+
+- 生物朝向旋转改用 `PoseStack.mulPose(Transformation)`（`mulPose(Quaternionf)` 已移除）
 
 ## [26.2-2] - 2026-09-04
 

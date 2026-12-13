@@ -1,7 +1,7 @@
 MobBottle
 ===
 
-Minecraft 26.3 生物展示瓶模组（Fabric 非官方版）。
+Minecraft 26.2-26.4 生物展示瓶模组（Fabric 非官方版）。
 
 ---
 
@@ -49,8 +49,8 @@ Minecraft 26.3 生物展示瓶模组（Fabric 非官方版）。
 
 支持版本：
 
-- Minecraft 26.3
-- Fabric Loader 0.19.5
+- Minecraft 26.2-26.4
+- Fabric Loader 0.20.1(26.4) 0.19.5(26.2-26.3)
 - 需要 Fabric API
 
 因为是开发中的 MOD，可能会出现各种问题。使用这个 MOD 时请自行备份游戏存档并自担风险。
@@ -60,7 +60,7 @@ Minecraft 26.3 生物展示瓶模组（Fabric 非官方版）。
 - 会向后降级吗（26.2-）？ 不会
 - 会迁移到（Neo）Forge 吗？ 不会
 - 会修 bug 吗？ 会的，欢迎反馈
-- 兼容光影吗？ 不确定，最新版钠（Sodium）与 Iris 不兼容，但支持钠
+- 兼容光影吗？ 没有关系，不会不兼容
 
 ## 语言
 

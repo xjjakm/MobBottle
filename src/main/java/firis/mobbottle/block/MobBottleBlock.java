@@ -23,6 +23,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
@@ -46,7 +47,7 @@ public class MobBottleBlock extends BaseEntityBlock {
             .isRedstoneConductor((BlockState blockState, BlockGetter blockGetter, BlockPos blockPos) -> false)
             .isSuffocating((BlockState blockState, BlockGetter blockGetter, BlockPos blockPos) -> false)
             .pushReaction(PushReaction.IMMOVEABLE)
-            .sound(SoundType.GLASS);
+            .sound(BlockSoundSets.GLASS);
 
     //モブボトル当たり判定
     protected static final VoxelShape VS_MOB_BOTTLE_BLOCK = Shapes.create(
